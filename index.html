@@ -4,75 +4,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruben</title>
+    <meta name="description" content="Portfólio de Bombillo, desenvolvedor web em formação.">
+    <title>RubenBombillo | Desenvolvedor web</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <header>
-        <h1>Ruben</h1>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-        <nav> <!--secao de navegacao do site.-->
-            <ul> <!--lista nao ordenada para links do nosso menu. -->
-              <li><a href="#sobre">sobre</a> </a></li>
-              <li><a href="#projetos"> projetos</a></a> </li>  
-              <li><a href="#contato"> contato</a></a> </li>
-              <li><a href="https://google.com.br" target="_blank">Google</a></a> </li>    
-            </ul> 
-        </nav>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="#inicio" class="logo">Ruben<span>.</span></a>
+            <nav aria-label="Menu principal">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <section id="sobre">
-        <h2> sobre min</h2>
+    <main id="conteudo">
 
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH_6XhBI1mL2WZZLW7cJAwnHZUcOWRA3ERtFXDgWSGeQ&s=10" alt="">
-        
-        <article>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <p class="eyebrow">Desenvolvedor web em formação</p>
+                <h1>Olá, eu sou o Bombillo.</h1>
+                <p class="lead">Estou aprendendo a criar sites modernos, limpos e responsivos. Este é o meu portfólio: aqui você conhece um pouco de mim, minhas habilidades e meus projetos.</p>
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                    <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+                </div>
+            </div>
+        </section>
 
+        <section id="sobre" class="section">
+            <div class="container split">
+                <div class="avatar" aria-hidden="true">R</div>
+                <div>
+                    <h2>Sobre mim</h2>
+                    <p>Olá, eu sou Bombillo e sou desenvolvedor web. Gosto de transformar ideias em páginas que sejam otimas e fáceis de usar, e estou sempre estudando para melhorar.</p>
+                </div>
+            </div>
+        </section>
 
-            <p>
-                ola eu sou ruben sou um desenvolvedor web... 
+        <section id="habilidades" class="section alt">
+            <div class="container">
+                <h2>Habilidades</h2>
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+        </section>
 
-                
-            </p>
-        </article>
-        <aside>
-<h3>Habilidades</h3>
+        <section id="projetos" class="section">
+            <div class="container">
+                <h2>Projetos</h2>
+                <div class="cards">
+                    <article class="card">
+                        <span class="tag">HTML · CSS</span>
+                        <h3>Portfólio</h3>
+                        <p>Este foi o primeiro site que desenvolvi estudando front-end.</p>
+                    </article>
+                    <!-- Para adicionar um projeto, copie o bloco <article class="card"> acima e troque os textos. -->
+                </div>
+            </div>
+        </section>
 
-<ul>
-    <li>HTML</li>
-    <li>CCS</3>
-    <li>JavaScrip</li>
-</ul>
+        <section id="contato" class="section alt">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Tem um projeto em mente? Entre em contato.</p>
+                <address>
+                    <p>E-mail: <a href="mailto:rubentest@gmail.com">rubentest@gmail.com</a></p>
+                    <p>Telefone: <a href="tel:9999999">9999999</a></p>
+                </address>
+            </div>
+        </section>
 
-        </aside>
+    </main>
 
-    </section>
-    <section id="projetos">
-
-        <h2>Projetos</h2>
-        <article>
-            <h3>Portafolios</h3>
-            <p>
-                Este foi o primeiro site que desenvolvi estudando front-end.
-            </p>
-        </article>
-    </section>
-    <footer>
-        <p>Direitos reservado a Ruben</p>
-        <section id="contato">
-
-        <h2>contato</h2>
-        <p>Tem um projeto em mente? entre em contato</p>
-
-        <address>
-
-            Email: <a href="rubentest@gmail.com">rubentest@gmail.com</a> <br>
-            Telefone: <a href="9999999">9999999</a> <br>
-
-
-
-        </address>
-        
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; Bombillo. Todos os direitos reservados.</p>
+        </div>
     </footer>
 </body>
 
