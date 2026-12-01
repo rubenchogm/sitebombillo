@@ -12,6 +12,24 @@
 <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
+    <div class="ticker">
+        <div class="container ticker-inner">
+            <div class="ticker-item">
+                <span class="ticker-symbol">BTC</span>
+                <span class="ticker-name">Bitcoin</span>
+                <span class="ticker-price" id="preco-BTCUSDT">Carregando…</span>
+                <span class="ticker-change" id="variacao-BTCUSDT"></span>
+            </div>
+            <div class="ticker-item">
+                <span class="ticker-symbol">BNB</span>
+                <span class="ticker-name">BNB</span>
+                <span class="ticker-price" id="preco-BNBUSDT">Carregando…</span>
+                <span class="ticker-change" id="variacao-BNBUSDT"></span>
+            </div>
+            <span class="ticker-note">Dados: Binance (USDT)</span>
+        </div>
+    </div>
+
     <header class="site-header">
         <div class="container nav-wrap">
             <a href="#inicio" class="logo">Ruben<span>.</span></a>
@@ -29,14 +47,61 @@
     <main id="conteudo">
 
         <section id="inicio" class="hero">
-            <div class="container">
-                <p class="eyebrow">Desenvolvedor web em formação</p>
-                <h1>Olá, eu sou o Bombillo.</h1>
-                <p class="lead">Estou aprendendo a criar sites modernos, limpos e responsivos. Este é o meu portfólio: aqui você conhece um pouco de mim, minhas habilidades e meus projetos.</p>
-                <div class="hero-actions">
-                    <a href="#projetos" class="btn btn-primary">Ver projetos</a>
-                    <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Desenvolvedor web em formação</p>
+                    <h1>Olá, eu sou o Bombillo.</h1>
+                    <p class="lead">Estou aprendendo a criar sites modernos, limpos e responsivos. Este é o meu portfólio: aqui você conhece um pouco de mim, minhas habilidades e meus projetos.</p>
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                        <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+                    </div>
                 </div>
+                <figure class="hero-art">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="titulo descricao">
+                        <title id="titulo">Bombillo táctico</title>
+                        <desc id="descricao">Lâmpada de forma convencional com anel de mira, circuito interno e indicadores de status.</desc>
+                        <style>
+                            .brilho { animation: pulso 3s ease-in-out infinite; }
+                            @keyframes pulso { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+                            @media (prefers-reduced-motion: reduce) { .brilho { animation: none; } }
+                        </style>
+                        <defs>
+                            <radialGradient id="gBrilho" cx="50%" cy="45%" r="50%">
+                                <stop offset="0" stop-color="#fbbf24" stop-opacity=".85"/>
+                                <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="gVidro" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0" stop-color="#e2e8f0" stop-opacity=".30"/>
+                                <stop offset="1" stop-color="#64748b" stop-opacity=".12"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M12 40 V12 H40 M260 12 H288 V40 M288 260 V288 H260 M40 288 H12 V260" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                        <circle cx="150" cy="140" r="122" fill="none" stroke="#38bdf8" stroke-opacity=".5" stroke-dasharray="4 6"/>
+                        <circle cx="150" cy="140" r="104" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
+                        <path d="M150 18 V30 M150 250 V262 M28 140 H40 M260 140 H272" stroke="#38bdf8" stroke-width="2"/>
+                        <circle class="brilho" cx="150" cy="128" r="72" fill="url(#gBrilho)"/>
+                        <path d="M118 196 C88 176 78 156 78 130 C78 92 110 62 150 62 C190 62 222 92 222 130 C222 156 212 176 182 196 Z" fill="url(#gVidro)" stroke="#94a3b8" stroke-width="2"/>
+                        <path d="M98 122 C98 100 112 84 130 78" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="80" y1="110" x2="220" y2="110" stroke="#38bdf8" stroke-opacity=".35" stroke-dasharray="2 4"/>
+                        <path d="M150 154 V112 H104 M150 112 H196" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+                        <circle cx="104" cy="112" r="3" fill="#38bdf8"/>
+                        <circle cx="196" cy="112" r="3" fill="#38bdf8"/>
+                        <circle cx="150" cy="112" r="2" fill="#38bdf8"/>
+                        <path d="M136 190 V172 L144 154 L150 168 L156 154 L164 172 V190" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linejoin="round"/>
+                        <path d="M141 190 V180 M159 190 V180" stroke="#f59e0b" stroke-width="2"/>
+                        <rect x="116" y="194" width="68" height="14" fill="#475569"/>
+                        <path d="M116 200 H184 M116 205 H184" stroke="#1e293b" stroke-width="2"/>
+                        <rect x="124" y="208" width="52" height="16" rx="3" fill="#334155"/>
+                        <path d="M124 214 H176 M124 219 H176" stroke="#0f172a" stroke-width="1.5"/>
+                        <path d="M140 224 H160 L156 232 H144 Z" fill="#1e293b"/>
+                        <circle cx="150" cy="236" r="3" fill="#38bdf8"/>
+                        <circle cx="222" cy="28" r="4" fill="#22c55e"/>
+                        <text x="230" y="32" fill="#e2e8f0" font-family="monospace" font-size="13">ON</text>
+                        <text x="22" y="278" fill="#e2e8f0" font-family="monospace" font-size="13">LUZ 100%</text>
+                        <text x="222" y="278" fill="#94a3b8" font-family="monospace" font-size="13">ID-01</text>
+                    </svg>
+                </figure>
             </div>
         </section>
 
@@ -93,6 +158,35 @@
             <p>&copy; Bombillo. Todos os direitos reservados.</p>
         </div>
     </footer>
+
+    <script>
+        const pares = ['BTCUSDT', 'BNBUSDT'];
+        const formatoNumero = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+        async function atualizarPrecos() {
+            try {
+                const url = 'https://api.binance.com/api/v3/ticker/24hr?symbols=' + encodeURIComponent(JSON.stringify(pares));
+                const resposta = await fetch(url);
+                if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
+                const dados = await resposta.json();
+                dados.forEach(function (item) {
+                    const preco = document.getElementById('preco-' + item.symbol);
+                    const variacao = document.getElementById('variacao-' + item.symbol);
+                    const percentual = Number(item.priceChangePercent);
+                    preco.textContent = formatoNumero.format(Number(item.lastPrice)) + ' USDT';
+                    variacao.textContent = (percentual >= 0 ? '+' : '') + formatoNumero.format(percentual) + '% 24h';
+                    variacao.className = 'ticker-change ' + (percentual >= 0 ? 'up' : 'down');
+                });
+            } catch (erro) {
+                document.querySelectorAll('.ticker-price').forEach(function (el) {
+                    el.textContent = 'Indisponível';
+                });
+            }
+        }
+
+        atualizarPrecos();
+        setInterval(atualizarPrecos, 15000);
+    </script>
 </body>
 
 </html>
